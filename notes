@@ -1,0 +1,16 @@
+react use jsx language
+node_modules is installer package
+babel converts javascript into html
+parameter(h1,null,'hello,world!')
+
+rules;
+1.single parent element
+2.javascript expressions in jsx
+  use curly brackets for js{}
+3.attributes use camelcase
+   onclick={handleclick}
+4.self closing tags
+5.inline styles as objects
+   <div style ={divstyle}>
+
+component creation in next class
